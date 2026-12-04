@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10251f" />
+  <title>EcoFlow | E-Waste Circularity Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="EcoFlow home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span><strong>eco<span>flow</span></strong><small>CAMPUS CIRCULARITY</small></span>
+      </a>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">◫</span> Overview</button>
+        <button class="nav-link" data-page="report"><span class="nav-icon">＋</span> Report an item</button>
+        <button class="nav-link" data-page="tracking"><span class="nav-icon">◎</span> Track requests</button>
+        <button class="nav-link" data-page="admin"><span class="nav-icon">▤</span> Admin dashboard</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="campus-card">
+          <div class="campus-icon">✳</div>
+          <div><strong>Campus initiative</strong><small>Make every device count.</small></div>
+        </div>
+        <div class="profile">
+          <div class="avatar">ST</div>
+          <div><strong>S26CSEUXXXX</strong><small></small></div>
+          <span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumbPage">Overview</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><i></i></span>
+          <button class="icon-button" title="Notifications" aria-label="Notifications">♧<b></b></button>
+          <div class="top-avatar">ST</div>
+        </div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE CAMPUS E-WASTE LOOP</div>
+            <h1>Give old tech a<br><em>better next life.</em></h1>
+            <p class="hero-copy">A simple way to report unused electronics, find their next best route, and follow each request through the circularity journey.</p>
+            <button class="primary-button" data-go="report">＋ Report an e-waste item <span>→</span></button>
+          </div>
+          <div class="hero-art" aria-label="Illustration of a circular electronics recycling concept">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div>
+            <div class="device device-laptop"><div class="screen"><span>eco</span><i>↻</i></div><div class="base"></div></div>
+            <div class="device device-phone"><div class="phone-screen"><span>✳</span></div></div>
+            <div class="leaf leaf-one">✦</div><div class="leaf leaf-two">✧</div>
+            <div class="art-caption"><span class="caption-dot"></span> REUSE · REPAIR · RECYCLE</div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>ITEMS REPORTED</span><span class="stat-icon green">↗</span></div><strong id="statReported">24</strong><small>Across the demo workspace</small></article>
+          <article class="stat-card"><div class="stat-top"><span>REUSE CANDIDATES</span><span class="stat-icon mint">↻</span></div><strong id="statReuse">09</strong><small>Potential for a second life</small></article>
+          <article class="stat-card"><div class="stat-top"><span>IN PROGRESS</span><span class="stat-icon amber">◷</span></div><strong id="statProgress">06</strong><small>Requests being coordinated</small></article>
+          <article class="stat-card"><div class="stat-top"><span>ROUTES SUGGESTED</span><span class="stat-icon blue">⌁</span></div><strong id="statRoutes">24</strong><small>Rule-based recommendations</small></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel journey-panel">
+            <div class="panel-heading"><div><div class="eyebrow">HOW IT WORKS</div><h2>One item. A smarter journey.</h2></div><span class="subtle-tag">7 STAGES</span></div>
+            <div class="journey">
+              <div class="journey-step"><span class="step-number">01</span><span class="step-symbol">＋</span><strong>Report</strong><small>Share item details</small></div>
+              <div class="journey-step"><span class="step-number">02</span><span class="step-symbol">⌕</span><strong>Assess</strong><small>Check its condition</small></div>
+              <div class="journey-step"><span class="step-number">03</span><span class="step-symbol">↗</span><strong>Recommend</strong><small>Find a suitable route</small></div>
+              <div class="journey-step"><span class="step-number">04</span><span class="step-symbol">⇄</span><strong>Collect</strong><small>Choose handover</small></div>
+              <div class="journey-step"><span class="step-number">05</span><span class="step-symbol">◎</span><strong>Track</strong><small>Follow progress</small></div>
+              <div class="journey-step"><span class="step-number">06</span><span class="step-symbol">♻</span><strong>Dispose</strong><small>Responsible handling</small></div>
+              <div class="journey-step"><span class="step-number">07</span><span class="step-symbol">▥</span><strong>Analyze</strong><small>Learn from the data</small></div>
+            </div>
+          </section>
+          <section class="panel activity-panel">
+            <div class="panel-heading"><div><div class="eyebrow">RECENT ACTIVITY</div><h2>Latest requests</h2></div><button class="text-button" data-go="tracking">View all →</button></div>
+            <div class="activity-list" id="recentActivity"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="page-report">
+        <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> START THE CIRCULAR JOURNEY</div><h1>Report an <em>item.</em></h1><p>Tell us a little about the device. EcoFlow will suggest a possible next step based on the information you provide.</p></div>
+        <div class="form-layout">
+          <form class="panel report-form" id="reportForm">
+            <div class="form-section-title"><span>01</span><div><h2>Device details</h2><p>What are you looking to pass on?</p></div></div>
+            <label>Device category <span>*</span>
+              <select id="category" required><option value="">Select a device</option><option>Laptop</option><option>Mobile phone</option><option>Tablet</option><option>Monitor</option><option>Charger / cable</option><option>Keyboard / mouse</option><option>Other electronics</option></select>
+            </label>
+            <div class="field-row">
+              <label>Approximate age
+                <select id="age"><option>Less than 1 year</option><option>1–2 years</option><option selected>3–5 years</option><option>More than 5 years</option><option>Not sure</option></select>
+              </label>
+              <label>Overall condition <span>*</span>
+                <select id="condition" required><option value="">Select condition</option><option value="working">Working</option><option value="minor">Minor issue</option><option value="major">Major issue</option><option value="not-working">Not working — may be repairable</option><option value="beyond-repair">Beyond repair</option></select>
+              </label>
+            </div>
+            <label>Battery condition
+              <select id="battery"><option value="normal">Normal / no known issue</option><option value="weak">Weak / does not hold charge</option><option value="swollen">Swollen or visibly damaged</option><option value="unknown">Not sure / not applicable</option></select>
+            </label>
+            <div class="form-divider"></div>
+            <div class="form-section-title"><span>02</span><div><h2>Additional information</h2><p>Add any useful details about the device.</p></div></div>
+            <label>Additional notes <small>(optional)</small>
+              <textarea id="notes" rows="3" placeholder="Mention any useful details about the item..."></textarea>
+            </label>
+            <button class="primary-button submit-button" type="submit">Assess my item <span>→</span></button>
+            <p class="form-footnote">Fields marked * are required. Do not submit personal or sensitive information.</p>
+          </form>
+          <aside class="side-info">
+            <div class="tip-card"><div class="tip-icon">✳</div><div class="eyebrow">WHY IT MATTERS</div><h3>Waste is a resource in the wrong place.</h3><p>Extending the useful life of electronics can reduce avoidable waste and help make better use of existing resources.</p><div class="tip-stat"><strong>12</strong><span>SDG 12 · Responsible<br>Consumption & Production</span></div></div>
+            <div class="safety-card"><span class="safety-icon">!</span><div><strong>Battery safety reminder</strong><p>If a battery appears swollen or damaged, do not attempt to repair or handle it unnecessarily. The prototype flags it for responsible handling by an appropriate authorized channel.</p></div></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-tracking">
+        <div class="page-intro split-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span> FOLLOW THE PROGRESS</div><h1>Request <em>tracker.</em></h1><p>See the suggested route and the latest status recorded for each demo request.</p></div><div class="search-box"><span>⌕</span><input id="trackingSearch" placeholder="Search request ID or device..." /></div></div>
+        <div class="panel table-panel"><div class="table-toolbar"><div><h2>All requests</h2><p id="trackingCount">Showing demo records</p></div><div class="toolbar-actions"><select id="statusFilter"><option value="all">All statuses</option><option>Reported</option><option>Scheduled</option><option>Collected</option><option>Completed</option></select><button class="secondary-button" id="exportTracking">↓ Export CSV</button></div></div>
+          <div class="table-wrap"><table><thead><tr><th>REQUEST ID</th><th>ITEM</th><th>RECOMMENDED ROUTE</th><th>DATE ADDED</th><th>STATUS</th><th></th></tr></thead><tbody id="trackingRows"></tbody></table></div>
+        </div>
+        <div class="notice"><span>ⓘ</span><p>Statuses in this prototype are illustrative records. A status update does not independently confirm that a recycler has processed an item.</p></div>
+      </section>
+
+      <section class="page" id="page-admin">
+        <div class="page-intro split-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span> COORDINATE THE LOOP</div><h1>Admin <em>overview.</em></h1><p>A lightweight view of submitted items and their suggested routes.</p></div><span class="admin-label">ADMIN VIEW · DEMO DATA</span></div>
+        <div class="admin-metrics"><div class="metric-card"><small>TOTAL REQUESTS</small><strong id="adminTotal">24</strong><span>All demo records</span></div><div class="metric-card"><small>REUSE ROUTE</small><strong id="adminReuse">09</strong><span>Suggested for reuse</span></div><div class="metric-card"><small>REPAIR ROUTE</small><strong id="adminRepair">08</strong><span>Suggested for repair</span></div><div class="metric-card"><small>RECYCLE ROUTE</small><strong id="adminRecycle">07</strong><span>Suggested for recycling</span></div></div>
+        <div class="panel table-panel"><div class="table-toolbar"><div><h2>Request management</h2><p>Update the demo status to show the tracking workflow.</p></div><div class="toolbar-actions"><input class="admin-search" id="adminSearch" placeholder="Search items..." /><button class="secondary-button" id="exportAdmin">↓ Export CSV</button></div></div>
+          <div class="table-wrap"><table><thead><tr><th>REQUEST</th><th>DEVICE</th><th>LOCATION</th><th>ROUTE</th><th>STATUS</th><th>UPDATE STATUS</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+        </div>
+        <div class="notice"><span>ⓘ</span><p>This admin view is a demonstration. In a deployed system, access control, verified collection records, database storage, and authorized recycling partner workflows would need to be implemented.</p></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="resultModal">
+    <div class="result-modal">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="result-check">✓</div><div class="eyebrow" id="modalEyebrow">STEP 1 · CONDITION ASSESSMENT</div><h2 id="modalTitle">Your item has a<br><em>recommended route.</em></h2>
+      <div class="recommendation" id="recommendation"></div>
+      <div class="handover-fields" id="handoverFields">
+        <div class="handover-heading"><span>02</span><div><strong>Arrange campus handover</strong><small>Where can the campus team find the device?</small></div></div>
+        <label>Campus location <span>*</span><input id="handoverLocation" type="text" placeholder="e.g. Hostel B, Academic Block" required /></label>
+        <label>Landmark or collection point <small>(optional)</small><input id="handoverLandmark" type="text" placeholder="e.g. Reception, security desk, lab" /></label>
+        <label>Preferred handover method</label>
+        <div class="choice-row"><label class="choice"><input type="radio" name="modalHandover" value="Pickup request" checked><span>⌖</span><b>Request pickup</b></label><label class="choice"><input type="radio" name="modalHandover" value="Drop-off"><span>⇩</span><b>I'll drop it off</b></label></div>
+      </div>
+      <p class="modal-note" id="modalNote">This is a basic rule-based suggestion for demonstration, not a certified technical assessment.</p>
+      <button class="primary-button" id="confirmHandover">Confirm handover request <span>→</span></button>
+      <button class="text-button modal-view-link" id="viewRequest" hidden>Go to request tracker →</button>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="detailModal"><div class="result-modal detail-modal"><button class="modal-close" id="closeDetailModal" aria-label="Close">×</button><div id="detailContent"></div></div></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
